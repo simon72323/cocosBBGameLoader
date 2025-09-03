@@ -1,0 +1,4 @@
+include:
+  - project: "gt/gmt/casino/infra/gitlab-cicd"
+    ref: originmain
+    file: "cicd/casino-game-loader.gitlab-ci.yml"

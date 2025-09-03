@@ -1,0 +1,27 @@
+{
+  "name": "gtgameloader",
+  "version": "1.7.12",
+  "uuid": "90a9285d-b3ad-48e8-ab1d-c90b2f294374",
+  "creator": {
+    "version": "3.8.4"
+  },
+  "scripts": {
+    "test": "jest --config=jest.config.js --coverage --coverageReporters=text-summary --coverageReporters=lcov --verbose --debug",
+    "get-version": "node -e \"console.log(require('./package.json').creator.version)\""
+  },
+  "dependencies": {
+    "@gt-npm/gt-lib-ts": "^1.1.51"
+  },
+  "devDependencies": {
+    "@sucrase/jest-plugin": "^3.0.0",
+    "@types/jest": "^29.5.14",
+    "@types/node-fetch": "^2.6.12",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jest-fetch-mock": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "ts-node": "10.9.2"
+  }
+}

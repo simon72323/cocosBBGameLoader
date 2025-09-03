@@ -1,0 +1,454 @@
+
+scr_jp_P.png
+size: 2047,890
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_pic/Rmb
+  rotate: false
+  xy: 1462, 195
+  size: 237, 118
+  orig: 240, 120
+  offset: 1, 2
+  index: -1
+01_pic/city_phone219
+  rotate: false
+  xy: 2, 120
+  size: 324, 768
+  orig: 324, 768
+  offset: 0, 0
+  index: -1
+01_pic/num_box_normal
+  rotate: true
+  xy: 1263, 460
+  size: 428, 115
+  orig: 428, 115
+  offset: 0, 0
+  index: -1
+01_pic/tx_grand
+  rotate: true
+  xy: 328, 370
+  size: 518, 154
+  orig: 518, 154
+  offset: 0, 0
+  index: -1
+01_pic/tx_jackpot
+  rotate: false
+  xy: 113, 53
+  size: 163, 65
+  orig: 163, 65
+  offset: 0, 0
+  index: -1
+01_pic/tx_major
+  rotate: true
+  xy: 950, 431
+  size: 457, 160
+  orig: 457, 160
+  offset: 0, 0
+  index: -1
+01_pic/tx_mini
+  rotate: true
+  xy: 1380, 546
+  size: 342, 144
+  orig: 342, 144
+  offset: 0, 0
+  index: -1
+01_pic/tx_minor
+  rotate: true
+  xy: 1112, 442
+  size: 446, 149
+  orig: 446, 149
+  offset: 0, 0
+  index: -1
+02_light/blue_light_phone
+  rotate: false
+  xy: 1929, 348
+  size: 96, 59
+  orig: 96, 59
+  offset: 0, 0
+  index: -1
+02_light/blue_par
+  rotate: true
+  xy: 727, 542
+  size: 346, 221
+  orig: 346, 221
+  offset: 0, 0
+  index: -1
+02_light/blue_radiation_b
+  rotate: false
+  xy: 484, 415
+  size: 230, 142
+  orig: 230, 142
+  offset: 0, 0
+  index: -1
+02_light/circle_blue
+  rotate: false
+  xy: 1735, 332
+  size: 192, 163
+  orig: 192, 163
+  offset: 0, 0
+  index: -1
+02_light/spotlight_1
+  rotate: false
+  xy: 1089, 307
+  size: 13, 122
+  orig: 13, 122
+  offset: 0, 0
+  index: -1
+02_light/spotlight_2
+  rotate: false
+  xy: 1069, 305
+  size: 18, 124
+  orig: 18, 124
+  offset: 0, 0
+  index: -1
+02_light/spotlight_3
+  rotate: false
+  xy: 1847, 32
+  size: 13, 121
+  orig: 13, 121
+  offset: 0, 0
+  index: -1
+02_light/sun
+  rotate: true
+  xy: 1678, 677
+  size: 211, 179
+  orig: 211, 179
+  offset: 0, 0
+  index: -1
+02_light/sun_bkg
+  rotate: false
+  xy: 1909, 189
+  size: 122, 141
+  orig: 122, 141
+  offset: 0, 0
+  index: -1
+02_light/sun_par
+  rotate: false
+  xy: 484, 559
+  size: 241, 329
+  orig: 241, 329
+  offset: 0, 0
+  index: -1
+03_tx/line_shine_003
+  rotate: true
+  xy: 1929, 409
+  size: 128, 111
+  orig: 128, 111
+  offset: 0, 0
+  index: -1
+03_tx/ring_010
+  rotate: false
+  xy: 1236, 53
+  size: 128, 127
+  orig: 128, 127
+  offset: 0, 0
+  index: -1
+03_tx/ring_024
+  rotate: false
+  xy: 1526, 606
+  size: 150, 282
+  orig: 150, 282
+  offset: 0, 0
+  index: -1
+03_tx/tx_star
+  rotate: false
+  xy: 1288, 369
+  size: 89, 89
+  orig: 89, 89
+  offset: 0, 0
+  index: -1
+04_fx/firework_big/firework_big_0004
+  rotate: false
+  xy: 1526, 556
+  size: 18, 18
+  orig: 200, 200
+  offset: 88, 131
+  index: -1
+04_fx/firework_big/firework_big_0008
+  rotate: false
+  xy: 1526, 576
+  size: 27, 28
+  orig: 200, 200
+  offset: 84, 130
+  index: -1
+04_fx/firework_big/firework_big_0012
+  rotate: false
+  xy: 1874, 500
+  size: 37, 37
+  orig: 200, 200
+  offset: 79, 128
+  index: -1
+04_fx/firework_big/firework_big_0016
+  rotate: false
+  xy: 893, 493
+  size: 46, 47
+  orig: 200, 200
+  offset: 74, 125
+  index: -1
+04_fx/firework_big/firework_big_0020
+  rotate: false
+  xy: 832, 301
+  size: 56, 57
+  orig: 200, 200
+  offset: 69, 121
+  index: -1
+04_fx/firework_big/firework_big_0024
+  rotate: false
+  xy: 987, 102
+  size: 66, 67
+  orig: 200, 200
+  offset: 64, 116
+  index: -1
+04_fx/firework_big/firework_big_0028
+  rotate: false
+  xy: 987, 171
+  size: 76, 78
+  orig: 200, 200
+  offset: 59, 110
+  index: -1
+04_fx/firework_big/firework_big_0032
+  rotate: false
+  xy: 1366, 92
+  size: 86, 88
+  orig: 200, 200
+  offset: 54, 103
+  index: -1
+04_fx/firework_big/firework_big_0036
+  rotate: true
+  xy: 987, 2
+  size: 96, 98
+  orig: 200, 200
+  offset: 49, 96
+  index: -1
+04_fx/firework_big/firework_big_0040
+  rotate: true
+  xy: 1558, 498
+  size: 106, 109
+  orig: 200, 200
+  offset: 44, 87
+  index: -1
+04_fx/firework_big/firework_big_0044
+  rotate: false
+  xy: 1606, 73
+  size: 117, 120
+  orig: 200, 200
+  offset: 39, 77
+  index: -1
+04_fx/firework_big/firework_big_0048
+  rotate: false
+  xy: 1909, 57
+  size: 128, 130
+  orig: 200, 200
+  offset: 33, 67
+  index: -1
+04_fx/firework_big/firework_big_0052
+  rotate: true
+  xy: 328, 55
+  size: 138, 142
+  orig: 200, 200
+  offset: 28, 55
+  index: -1
+04_fx/firework_big/firework_big_0056
+  rotate: true
+  xy: 832, 99
+  size: 150, 153
+  orig: 200, 200
+  offset: 22, 43
+  index: -1
+04_fx/firework_big/firework_big_0060
+  rotate: false
+  xy: 1874, 539
+  size: 160, 165
+  orig: 200, 200
+  offset: 17, 30
+  index: -1
+04_fx/firework_big/firework_big_0064
+  rotate: false
+  xy: 484, 235
+  size: 172, 178
+  orig: 200, 200
+  offset: 11, 15
+  index: -1
+04_fx/firework_big/firework_big_0068
+  rotate: false
+  xy: 1859, 706
+  size: 176, 182
+  orig: 200, 200
+  offset: 9, 9
+  index: -1
+04_fx/firework_big/firework_big_0070
+  rotate: false
+  xy: 716, 360
+  size: 175, 180
+  orig: 200, 200
+  offset: 10, 10
+  index: -1
+04_fx/firework_big/firework_big_0072
+  rotate: false
+  xy: 1112, 262
+  size: 174, 178
+  orig: 200, 200
+  offset: 10, 10
+  index: -1
+04_fx/firework_big/firework_big_0074
+  rotate: false
+  xy: 658, 183
+  size: 172, 175
+  orig: 200, 200
+  offset: 11, 11
+  index: -1
+04_fx/firework_big/firework_big_0076
+  rotate: false
+  xy: 328, 195
+  size: 151, 173
+  orig: 200, 200
+  offset: 18, 11
+  index: -1
+04_fx/firework_out/firework_out_0004
+  rotate: false
+  xy: 2027, 389
+  size: 18, 18
+  orig: 200, 200
+  offset: 88, 131
+  index: -1
+04_fx/firework_out/firework_out_0008
+  rotate: false
+  xy: 1462, 332
+  size: 27, 28
+  orig: 200, 200
+  offset: 84, 130
+  index: -1
+04_fx/firework_out/firework_out_0012
+  rotate: false
+  xy: 658, 376
+  size: 37, 37
+  orig: 200, 200
+  offset: 79, 128
+  index: -1
+04_fx/firework_out/firework_out_0016
+  rotate: false
+  xy: 893, 444
+  size: 46, 47
+  orig: 200, 200
+  offset: 74, 125
+  index: -1
+04_fx/firework_out/firework_out_0020
+  rotate: false
+  xy: 768, 124
+  size: 56, 57
+  orig: 200, 200
+  offset: 69, 121
+  index: -1
+04_fx/firework_out/firework_out_0024
+  rotate: false
+  xy: 1366, 23
+  size: 66, 67
+  orig: 200, 200
+  offset: 64, 116
+  index: -1
+04_fx/firework_out/firework_out_0028
+  rotate: false
+  xy: 856, 19
+  size: 76, 78
+  orig: 200, 200
+  offset: 59, 110
+  index: -1
+04_fx/firework_out/firework_out_0032
+  rotate: false
+  xy: 768, 9
+  size: 86, 88
+  orig: 200, 200
+  offset: 54, 103
+  index: -1
+04_fx/firework_out/firework_out_0036
+  rotate: true
+  xy: 1087, 2
+  size: 96, 98
+  orig: 200, 200
+  offset: 49, 96
+  index: -1
+04_fx/firework_out/firework_out_0040
+  rotate: true
+  xy: 2, 12
+  size: 106, 109
+  orig: 200, 200
+  offset: 44, 87
+  index: -1
+04_fx/firework_out/firework_out_0044
+  rotate: true
+  xy: 1725, 36
+  size: 117, 120
+  orig: 200, 200
+  offset: 39, 77
+  index: -1
+04_fx/firework_out/firework_out_0048
+  rotate: true
+  xy: 636, 53
+  size: 128, 130
+  orig: 200, 200
+  offset: 33, 67
+  index: -1
+04_fx/firework_out/firework_out_0052
+  rotate: true
+  xy: 1462, 55
+  size: 138, 142
+  orig: 200, 200
+  offset: 28, 55
+  index: -1
+04_fx/firework_out/firework_out_0056
+  rotate: true
+  xy: 481, 83
+  size: 150, 153
+  orig: 200, 200
+  offset: 22, 43
+  index: -1
+04_fx/firework_out/firework_out_0060
+  rotate: true
+  xy: 1069, 100
+  size: 160, 165
+  orig: 200, 200
+  offset: 17, 30
+  index: -1
+04_fx/firework_out/firework_out_0064
+  rotate: false
+  xy: 1288, 182
+  size: 172, 178
+  orig: 200, 200
+  offset: 11, 15
+  index: -1
+04_fx/firework_out/firework_out_0068
+  rotate: false
+  xy: 1380, 362
+  size: 176, 182
+  orig: 200, 200
+  offset: 9, 9
+  index: -1
+04_fx/firework_out/firework_out_0070
+  rotate: false
+  xy: 1558, 315
+  size: 175, 180
+  orig: 200, 200
+  offset: 10, 10
+  index: -1
+04_fx/firework_out/firework_out_0072
+  rotate: false
+  xy: 893, 251
+  size: 174, 178
+  orig: 200, 200
+  offset: 10, 10
+  index: -1
+04_fx/firework_out/firework_out_0074
+  rotate: false
+  xy: 1735, 155
+  size: 172, 175
+  orig: 200, 200
+  offset: 11, 11
+  index: -1
+04_fx/firework_out/firework_out_0076
+  rotate: true
+  xy: 1678, 497
+  size: 178, 194
+  orig: 178, 194
+  offset: 0, 0
+  index: -1
